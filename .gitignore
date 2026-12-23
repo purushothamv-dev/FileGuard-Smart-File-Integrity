@@ -1,0 +1,19 @@
+﻿# Compiled executable
+*.exe
+*.o
+*.obj
+
+# Generated reports
+report.csv
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
